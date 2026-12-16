@@ -1,0 +1,36 @@
+# Private journal (maps.sqlite3), SQLite sidecars and local backups
+*.sqlite*
+*.db
+*.db-*
+*.db.*
+
+# Widget state
+map-device.lock
+window.ini
+
+# Local interpreters, virtual environments and secrets
+.python/
+.venv*/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated Python files and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Local editor and macOS files
+.idea/
+.vscode/
+.DS_Store
+._*
